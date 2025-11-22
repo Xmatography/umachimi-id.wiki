@@ -1,93 +1,130 @@
+# Selamat datang di wiki Umachimi!
 
-# 🐎 Umachimi-ID --- Pengenalan Proyek
+[**Umachimi**](https://github.com/Xmatography/umachimi-id) adalah proyek translasi terpusat berbasis komunitas untuk sebuah game simulasi gadis kuda dengan bahasa Indonesia atau bahasa daerah yang berada di kepulauan Indonesia.
 
-**Umachimi-ID** adalah proyek lokalisasi *Umamusume: Pretty Derby* ke
-Bahasa Indonesia, berbasis sistem Hachimi.\
-Tujuan utama proyek ini adalah membuat pengalaman bermain lebih nyaman
-bagi pemain Indonesia dengan UI, teks, dialog, dan konten lain yang
-diterjemahkan secara akurat dan rapi. ✨
+Proyek ini dikemas dalam bentuk repositori Git, dengan format yang hanya bisa dimuat melalui [Hachimi](https://hachimi.noccu.art).
 
-## 📚 Daftar Isi
+Tujuannya untuk memberikan pengalaman familiar kepada pemain di Indonesia, hingga memperlebar akses terhadap individu yang memiliki keterbatasan akan kemampuan bahasa yang tersedia pada rilisan resmi.
 
--   Tentang Proyek\
--   Fitur Utama\
--   Cepat Mulai (Quick Start)\
--   Struktur Direktori\
--   Cara Instalasi\
--   Kontribusi\
--   Catatan Rilis\
--   Kontributor & Lisensi
+Halaman ini adalah halaman wiki yang memuat informasi tentang panduan, pedoman, hingga status dari penerjemahan dari proyek ini
 
-## ❓ Tentang Proyek
+> [!IMPORTANT]
+> Sebagaimana proyek [Hachimi](https://hachimi.noccu.art) ditujukan, kami himbau untuk tidak menyalin tautan repositori ini untuk disebarkan secara luas.
 
-Umachimi-ID menyediakan terjemahan lengkap untuk berbagai bagian game,
-termasuk UI, sistem, komentar race, hingga narasi. Proyek ini dikelola
-komunitas dan selalu terbuka untuk perbaikan atau penambahan dari
-kontributor lain. ✌️
+# 🐎 Informasi Panduan dan Syarat Kontribusi
 
-## ✨ Fitur Utama
+## _Quickstart_
+Sebagai permulaan untuk kontribusi, lakukan _clone_ dengan perintah berikut di Terminal/Shell:
+```
+git clone --branch nama_branch https://github.com/Xmatography/umachimi-id
+```
+`nama_branch` mengacu kepada _branch_ yang dikhususkan untuk kontribusi pada area berikut ini:
++ `antarmuka` untuk bagian _UI (User Interface)_ 
++ `cerita-lirik` untuk bagian Cerita dan Lirik Lagu
++ `karakter` untuk bagian karakter
++ `training` untuk bagian Skenario Pelatihan
++ `komik` untuk bagian komik (_ichi-koma_) 
++ `grafik` untuk bagian aset grafis
++ `staging` untuk lingkungan _staging_ (ujicoba). yang merasa ingin cepat mencoba-coba hasil kontribusi terkini boleh gunakan _branch_ ini.
 
--   🔤 **Terjemahan UI & Teks Gameplay**\
--   🗂️ **Struktur File Rapi & Modular**\
--   🛠️ **Kompatibel dengan sistem Hachimi**\
--   🌍 **Dukungan untuk variasi bahasa & gaya lokal**
+## Informasi
 
-## 🚀 Cepat Mulai (Quick Start)
+Di dalam repositori ini, folder `localized_data` adalah inti dari proyek ini. Kemudian direktori repositori pusat Hachimi akan mengunduh berkas-berkas di dalam folder terkait sebagai bentuk penyaluran kepada salinan gim milik kalian.
 
-1.  Clone repo:
+Isi folder tersebut dijelaskan sebagai berikut: 
 
-    ``` bash
-    git clone https://github.com/Xmatography/umachimi-id.git
-    ```
+```
+📁 localized_data
+ ┣ 📂 assets                                # Aset ikon, texture dll
+ ┣ 📄 includes_android                      # Aset khusus android
+ ┣ 📄 includes_win                          # Aset khusus windows
+ ┣ 📜 character_system_text_dict.json       # Berkas interaksi karakter
+ ┣ 📜 config.json                           # Berkas konfigurasi
+ ┣ 📜 hashed_dict.json                      # Berkas dictionary aset dalam hash
+ ┣ 📜 localize_dict.json                    # Berkas dictionary lokalisasi
+ ┣ 📜 race_jikkyo_comment_dict.json         # Berkas dictionary komentator lomba
+ ┣ 📜 race_jikkyo_message_dict.json         # Berkas dictionary teks komentator lomba
+ ┣ 📜 text_data_dict.json                   # Berkas dictionary teks komentator lomba
+```
 
-2.  Masuk ke folder `localized_data`.\
+Untuk bisa mengubah berkas-berkas terkait, Kami menyarankan untuk mengikuti langkah-langkah yang tersedia melalui dokumentasi yang disediakan [__Hachimi__ di tautan ini](https://hachimi.noccu.art/docs/translation-guide/welcome)
 
-3.  Ikuti instruksi pemasangan pada halaman release.
+## Syarat
+Berikut adalah syarat-syarat yang harus dipenuhi agar diakui sebagai kontributor tetap dari proyek ini:
 
-## 📁 Struktur Direktori (singkat)
+### Syarat umum
++ Kontributor harus menguasai beberapa alat yang dibutuhkan (**Git, Visual Studio Code, Python, SQLite, Rust, dan Unity**) untuk mendukung hal teknis proyek.
++ Kontributor harus menjelaskan perubahan yang diterapkan pada setiap **_Pull Request_ (PR)** yang diajukan.
++ Laporkan setiap permasalahan, melalui _channel_ `#bug-report👾` di server Discord komunitas (lihat [Dukungan](#dukungan))
 
-    localized_data/
-    ┣ assets/                      
-    ┣ includes_android/            
-    ┣ includes_win/                
-    ┣ character_system_text_dict.json
-    ┣ config.json
-    ┣ localize_dict.json
-    ┣ race_jikkyo_comment_dict.json
-    ┣ text_data_dict.json
+### Syarat minimum
+Ketika syarat umum dipenuhi jika kontributor ingin kontribusi terhadap translasi, diharapkan untuk memenuhi syarat minimum berikut:
 
-## 🛠️ Cara Instalasi
+|konteks|syarat minimum|kriteria penerimaan|
+|-|-|-|
+|Antarmuka/_UI_,<br>Skenario Pelatihan|<ul><li>Terjemahkan semua area dalam satu _Scene_ antarmuka yang dituju.</li><li>Termasuk aset grafis</li><li> Termasuk informasi bantuan dalam antarmuka</li>|Kontribusi diterima apabila 60% selesai pada teks, termasuk aset grafis|
+|Cerita|<ul><li>Utama: Minimal 5 chapter pertama</li><li>Karakter: Minimal 7 chapter pertama</li><li>Event: Minimal 3 chapter pertama</li><ul>|Diterima apabila salah satu syarat minimum terpenuhi|
+|Teks Sistem (umum)|<ul><li>Mengikuti pedoman translasi</li></ul>|Lihat bagian Antarmuka/_UI_|
+|Teks Sistem (berkaitan dengan karakter)|<ul><li>Mengikuti pedoman translasi</li><ul>|Diterima apabila 50% kalimat dialog karakter diterjemahkan|
+|Teks Sistem (Event)|<ul><li>Mengikuti pedoman translasi</li></ul>|Diterima apabila 100% kalimat dialog karakter diterjemahkan|
 
-Lihat halaman **Releases** untuk paket komplit dan cara pemasangan.\
-Biasanya cukup salin folder `localized_data` ke direktori sesuai
-petunjuk build yang digunakan.
+### Peraturan
++ Jika ingin kontribusi, lakukan _fork_ pada repositori proyek ini dan mengirimkan **_Pull Request_ (PR)** kepada _branch_ terkait sesuai area yang diterjemahkan.
++ Kalian bebas mengirimkan **_Pull Request_ (PR)** kapan saja. **Namun**;
++ Semua supervisor hanya akan mengecek PR kontributor pada **Kamis hingga Sabtu.**
++ Walau di luar waktu tersebut mereka ada di forum, bukan berarti mereka bersedia membicarakan kondisi PR atau diskusi teknis proyek. **Supervisor berhak menolak** pertanyaan terkait **di luar jadwal**.
++ Rilis _Update_ penerjemahan dilakukan **dua minggu sekali** hingga **sebulan sekali** pada hari **Sabtu** dengan melakukan _branch merging_ ke `main` oleh _Project Leader_
++ Dilarang mengirimkan PR ke _branch_ `main` . Kami otomatis menolak.
++ Gunakan bahasa yang sopan dalam melakukan PR. 
 
-## 🤝 Kontribusi
+# 📚 Pedoman Translasi
 
-Kontribusi sangat terbuka!\
-Kamu bisa membantu dengan: - Koreksi terjemahan\
-- Perbaikan struktur JSON\
-- Penambahan dokumentasi\
-- Penyesuaian gaya bahasa lokal
+Untuk mencapai pengalaman pengguna agar familiar dengan bahasa yang dipakai di dalam proyek ini, ada hal-hal yang perlu ditaati agar bisa diterima kala **_Pull Request_ (PR)** dari kontributor telah sampai ke Supervisor. Berikut tabel pedoman yang dimaksud.
 
-Buka Pull Request atau Issue jika ingin menambahkan sesuatu. 🙌
+|konteks translasi|cara penerjemahan, anjuran, larangan|
+|-|-|
+|Umum|1. Utamakan bahasa pemersatu. (**Bahasa Indonesia**) dan wajib mengikuti acuan/kaidah yang berlaku (KBBI/EYD).<br>2. Selalu diskusikan kepada supervisor untuk diksi yang sekiranya butuh penyesuaian.<br>3. Selain yang diperbolehkan, mohon untuk tidak menggunakan pendekatan bahasa informal yang terlalu jauh dari makna prinsip penerjemahan (mis: bahasa dari hal viral, _medsos_, dll).<br>4.**Dilarang** untuk menggunakan diksi/pendekatan bahasa yang bersifat _inside joke_ hingga bersifat stereotip bagi pengguna tertentu.|
+|Antarmuka/_UI_|**1. Gunakan bahasa pemersatu.** atau;<br>2. Gunakan **Bahasa formal/pemersatu daerah utama** dari bahasa daerah terkait (untuk kontributor bahasa daerah).<br>2. Gunakan **bahasa netral** dan **baku**. (jika memungkinkan)|
+|Dialog Karakter|1. Utamakan **bahasa yang sopan**.<br>2. Boleh menggunakan kata-kata informal yang sesuai dengan karakternya<br>2. Jika menggunakan bahasa daerah, harap dijaga familiaritasnya demi pengalaman yang baik terhadap pengguna akhir.<br>3.**Khusus kontributor untuk bahasa daerah**, pastikan pengguna akhir bisa membedakan **dialek** yang akan digunakan.|
+|Komentator Balapan|Demi akurasi akan refleksi profesionalisme seperti referensi asli dari gim ini, **bahasa formal dan netral diwajibkan** terlepas dari bahasa yang digunakan.|
+|Istilah-istilah teknis|Lihat [📚 Daftar konsensus istilah _in-game_](#-daftar-konsensus-istilah-in-game)|
 
-## 📝 Catatan Rilis
 
-Semua versi dan changelog tersedia di tab **Releases**.\
-Pastikan versi yang kamu unduh sesuai dengan versi Hachimi/engine yang
-dipakai saat ini.
+## 📚 Daftar konsensus istilah _in-game_
 
-## 👥 Kontributor & Kredensial
+Selain terjemahan secara umum dengan acuan kritis terhadap kaidah-kaidah tatabahasa Indonesia dari kalimat hingga diksi (tergantung situasi), berikut adalah istilah-istilah khusus _in-game_ yang disepakati:
 
-Terima kasih untuk semua kontributor yang sudah membantu pengembangan
-proyek ini! 💚\
-- `@Xmatography`\
-- `@Vin..Tar`\
-- `@MisuMasu`\
-- dan rekan komunitas lainnya.
+|istilah dalam game|istilah yang disepakati (atau dengan singkatan)|
+|-|-|
+|[_that titular name of the horsegirl_]|[tetap ditulis dengan hal yang sama]<br>boleh juga _Gadis Kuda_, atau mengikuti global (Trainee).|
+|Trainer|Trainer (**subjek**)|
+|Train (_with various affixes_)| Latih (dengan beragam imbuhan)
+|Level|Tingkat; Tk.|
+|Time|Waktu; Wkt.|
+|Potential|Potensi|
+|Rest|Rehat|
+|Infirmary|Klinik|
+|Recreation|Piknik|
+|Rest & Recreation|Libur|
+|Title|Gelar|
+|[istilah yang sudah familiar pada edisi Global]|[diimpor dengan penyesuaian]|
 
-## 📜 Lisensi
+> Daftar akan terus bertambah/berubah mengikuti situasi kedepannya.
 
-Lihat file **LICENSE** atau README pada repositori untuk detail lebih
-lanjut.
+# Dukungan
+Kamu bisa mendukung proyek ini dengan:
++ Mengirimkan _**Pull Request**_ pada _branch_ yang tersedia di repositori (lihat [_Quickstart_](#quickstart))
++ Mengikuti [server Discord komunitas Umachimi](https://discord.gg/AWTxS25sWw)
++ Berdonasi untuk keberlangsungan proyek ini (sedang dalam wacana)
+
+# Kerabat Kerja
++ Project Leader : [**Xmatography**](https://github.com/Xmatography)
++ Supervisor/Kontributor:
+    + Antarmuka/_UI_ : [Ikazuu](https://github.com/1kazuu), [gagakitem](https://github.com/crmrbls) 
+    + Cerita, Lirik Lagu: [Xmatography](https://github.com/Xmatography), [MisuMatsu](https://github.com/fadlanaruf)
+    + Karakter: [Xmatography](https://github.com/Xmatography), [MisuMatsu]()
+    + Skenario : [Xmatography](https://github.com/Xmatography)
+    + Komik (_ichi-koma_) : [Xmatography](https://github.com/Xmatography)
+    + Aset grafis : [Xmatography](https://github.com/Xmatography), [gagakitem](https://github.com/crmrbls)
+
+> Proyek ini terwujud berkat bantuan dari komunitas [**Hachimi**](https://hachimi.noccu.art)
