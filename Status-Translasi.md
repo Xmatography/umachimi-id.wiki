@@ -7,222 +7,190 @@ Berikut adalah tabel legenda status sebagai isyarat keadaan suatu pekerjaan tran
 > [!IMPORTANT] 
 > Kontributor harus memenuhi **syarat minimum** agar dianggap sah untuk menerjemahkan area tertentu pada game.<br>Klik [tautan ini](https://github.com/Xmatography/umachimi-id/wiki#syarat-minimum) untuk mengetahui syarat tersebut.
 
-|status|catatan|
+|Status|Catatan|
 |-|-|
 |**[tidak terdaftar/tertulis]**|tidak ada terjemahan di area terkait, ayo kontribusi!|
 |exist|terjemahan ada di tempat lain; akan dipertimbangkan (untuk diimpor ke proyek ini) tergantung situasi-kondisi.|
-|progress|translasi sedang berlangsung (terutama di bagian yang tersedia)|
-|~progress~ / stall|pekerjaan translasi tidak tuntas, dijeda, atau batal. bagian dalam area terkait yang diterjemahkan sebelumnya, **mungkin tidak akan dirilis.**|
+|Progress|translasi sedang berlangsung (terutama di bagian yang tersedia)|
+|~Progress~ / stall|pekerjaan translasi tidak tuntas, dijeda, atau batal. bagian dalam area terkait yang diterjemahkan sebelumnya, **mungkin tidak akan dirilis.**|
 |**cancel**|translasi terkonfirmasi dibatalkan sepenuhnya, dianggap sama seperti status **[tidak terdaftar/tertulis]**|
-|**complete**|semua bagian pada area terkait telah diterjemahkan|
+|**Complete**|semua bagian pada area terkait telah diterjemahkan|
 
-Supervisor berhak menentukan batas waktu (_deadline_) penerjemahan pada catatan di tabel pekerjaan translasi Cerita, Karakter, dan Antarmuka. Diharapkan kontributor berkomunikasi kepada Supervisor untuk negosiasi terkait hal tersebut.
+Supervisor / Kurator berhak menentukan batas waktu (_deadline_) penerjemahan pada catatan di tabel pekerjaan translasi Cerita, Karakter, dan Antarmuka. Diharapkan kontributor berkomunikasi kepada Supervisor / Kurator untuk negosiasi terkait hal tersebut.
+
+# Pengelola Repositori
+- [**Xmatography**](https://github.com/Xmatography)
+- [**Papah-Chan**](https://github.com/FahriAdison)
+- [**gagakitem**](https://github.com/ggktm)
+- [**Ikazuu**](https://github.com/1kazuu)
 
 
-# Antarmuka
 
-## Supervisor
-- [**1kazuu**](https://github.com/1kazuu)
+# Antarmuka / UI
+
+## Supervisor / Kurator
+- [**Ikazuu**](https://github.com/1kazuu)
 - [**gagakitem**](https://github.com/ggktm)
 
-### Layar Judul (Title Screen)
-|status|translator|catatan|
+### Layar Judul (_Title Screen_)
+|Status|Translator|Catatan|
 |-|-|-|
-|progress|[**gagakitem**](https://github.com/ggktm)||
+|Progress|[**gagakitem**](https://github.com/ggktm) & [**Ikazuu**](https://github.com/1kazuu)||
 
 ### Beranda
-|nama|status|translator|catatan|
+|Nama|Status|Translator|Catatan|
 |-|-|-|-|
-|TEAM RANK|progress|[**1kazuu**](https://github.com/1kazuu)|90% (need graphic asset translators)|
-|TP/RP|progress|[**1kazuu**](https://github.com/1kazuu)|90%|
-|Buku Catatan Trainer|Complete|[**1kazuu**](https://github.com/1kazuu)||
-|Misi|Complete|[**1kazuu**](https://github.com/1kazuu)||
-|Hadiah|Complete|[**1kazuu**](https://github.com/1kazuu)||
-|Sirkel|progress|[**1kazuu**](https://github.com/1kazuu)|80%|
-|Konser|Complete|[**1kazuu**](https://github.com/1kazuu)||
-|Toko|Complete|[**1kazuu**](https://github.com/1kazuu)||
-|Event Nasional|progress|[**1kazuu**](https://github.com/1kazuu)|80%|
+|UI utama|**Complete**|[**Ikazuu**](https://github.com/1kazuu)||
+|Teks data|Progress|[**Ikazuu**](https://github.com/1kazuu)|90%|
+|Aset grafis|**Complete**|[**FreyDerika**](https://github.com/FreyDerika) & [**gagakitem**](https://github.com/ggktm)| |
 
 ### Organize (OSIS)
-|nama|status|translator|catatan|
+|Nama|Status|Translator|Catatan|
 |-|-|-|-|
-|Karakter|Complete|[**1kazuu**](https://github.com/1kazuu)||
-|Kartu Support|Complete|[**1kazuu**](https://github.com/1kazuu)||
-|Hall of Fame|progress|[**1kazuu**](https://github.com/1kazuu)|90% (Transfer event)|
+|UI utama|**Complete**|[**Ikazuu**](https://github.com/1kazuu)||
+|Teks data|Progress|[**Ikazuu**](https://github.com/1kazuu)|80%|
+|Aset grafis|**Complete**|[**FreyDerika**](https://github.com/FreyDerika)||
 
 ### Cerita ( UI )
-|nama|status|translator|catatan|
+|Nama|Status|Translator|Catatan|
 |-|-|-|-|
-|Cerita Utama|progress[**1kazuu**](https://github.com/1kazuu)|90% (need graphic asset translators)|
-|Cerita Karakter|progress|[**1kazuu**](https://github.com/1kazuu)|90%|
-|Extra|Complete|[**1kazuu**](https://github.com/1kazuu)||
-|Galeri Event Karir|Complete|[**1kazuu**](https://github.com/1kazuu)||
+|UI utama|Progress|[**Ikazuu**](https://github.com/1kazuu)|90%|
+|Teks data|Progress|[**Ikazuu**](https://github.com/1kazuu)||
+|Aset grafis||||
 
-### Lomba (Race)
-|nama|status|translator|catatan|
+### Lomba (_Race_)
+|Nama|Status|Translator|Catatan|
 |-|-|-|-|
-|Team Trials|progress|[**1kazuu**](https://github.com/1kazuu)|80% (need graphic asset translators)|
-|Event Balapan|progress|[**1kazuu**](https://github.com/1kazuu)|80% (need graphic asset translators)|
-|Daily Race|Complete|[**1kazuu**](https://github.com/1kazuu)||
-|Custom Race|Complete|[**1kazuu**](https://github.com/1kazuu)||
+|UI utama|**Complete**|[**Ikazuu**](https://github.com/1kazuu)||
+|Teks data|Progress|[**Ikazuu**](https://github.com/1kazuu)||
+|Aset grafis|Progress|[**FreyDerika**](https://github.com/FreyDerika)||
 
 ### Gacha
-|nama|status|translator|catatan|
+|Nama|Status|Translator|Catatan|
 |-|-|-|-|
-|Assets|stall||need graphic asset translators|
-|Text Data|Complete|[**1kazuu**](https://github.com/1kazuu)||
+|UI utama|**Complete**|[**Ikazuu**](https://github.com/1kazuu)||
+|Teks data|Progress|[**Ikazuu**](https://github.com/1kazuu)||
+|Aset grafis||||
 
 ## Menu
-### Supervisor
-- [**1kazuu**](https://github.com/1kazuu)
+### Supervisor / Kurator
+- [**Ikazuu**](https://github.com/1kazuu)
 - [**gagakitem**](https://github.com/ggktm)
 ### Wajah Tombol
-|nama|status|translator|catatan|
+|Nama|Status|Translator|Catatan|
 |-|-|-|-|
-|footer menu|**complete**|[**gagakitem**](https://github.com/ggktm), [**FreyDerika**](https://github.com/ggktm)|aset grafis|
-|footer menu lanskap (Steam)|**complete**|[**gagakitem**](https://github.com/ggktm)|aset grafis|
-|Training (single)|progress|[**FreyDerika**](https://github.com/ggktm)|aset grafis|
-|Beranda|**complete**|[**FreyDerika**](https://github.com/ggktm)|aset grafis|
+|Footer menu|**Complete**|[**FreyDerika**](https://github.com/FreyDerika) & [**gagakitem**](https://github.com/ggktm)|aset grafis|
+|Footer menu lanskap (Steam)|**Complete**|[**gagakitem**](https://github.com/ggktm)|aset grafis|
+|Training (single)|Progress|[**FreyDerika**](https://github.com/FreyDerika)|aset grafis|
+|Beranda|**Complete**|[**FreyDerika**](https://github.com/FreyDerika)|aset grafis|
 
 ### Dialog dalam Menu
-|nama|status|translator|catatan|
+|Nama|Status|Translator|Catatan|
 |-|-|-|-|
-|Yayoi Akikawa|Complete|[**1kazuu**](https://github.com/1kazuu)||
-|Tazuna Hayakawa|progress|[**1kazuu**](https://github.com/1kazuu)|80%|
+|Yayoi Akikawa|**Complete**|[**Ikazuu**](https://github.com/1kazuu)||
+|Tazuna Hayakawa|Progress|[**Ikazuu**](https://github.com/1kazuu)|80%|
 
 ### Trainer
-|nama|status|translator|catatan|
+|Nama|Status|Translator|Catatan|
 |-|-|-|-|
-|Inventaris|Complete|[**1kazuu**](https://github.com/1kazuu)||
-|Profil Trainer|Complete|[**1kazuu**](https://github.com/1kazuu)||
-|Gelar|progress|[**1kazuu**](https://github.com/1kazuu)|need graphic asset translators|
-|Ruang Piala|Complete|[**1kazuu**](https://github.com/1kazuu)||
-|Teman|Complete|[**1kazuu**](https://github.com/1kazuu)||
-|Pengaturan|progress|[**1kazuu**](https://github.com/1kazuu)|98%|
-|Foto|Complete|[**1kazuu**](https://github.com/1kazuu)||
-|Mesin Capit|progress|[**1kazuu**](https://github.com/1kazuu)|90% (need graphic asset translators)|
-|Training Pass|progress|[**1kazuu**](https://github.com/1kazuu)|90% (need graphic asset translators)|
----
+|UI utama|**Complete**|[**Ikazuu**](https://github.com/1kazuu)||
+|Teks data|Progress|[**Ikazuu**](https://github.com/1kazuu)||
+|Aset grafis||||
 
 ### Gadis Kuda
-|nama|status|translator|catatan|
+|Nama|Status|Translator|Catatan|
 |-|-|-|-|
-|Arsip|Complete|[**1kazuu**](https://github.com/1kazuu)||
-|Komik|progress|Neruu|need more assets translator|
-|Rahasia|progress|[**1kazuu**](https://github.com/1kazuu)||
-|Ganti Kostum|Complete|[**1kazuu**](https://github.com/1kazuu)||
-|Jalan-jalan|Complete|[**1kazuu**](https://github.com/1kazuu)||
+|UI utama|**Complete**|[**Ikazuu**](https://github.com/1kazuu)||
+|Teks data|Progress|[**Xmatography**](https://github.com/Xmatography) & [**Ikazuu**](https://github.com/1kazuu)||
+|Aset grafis|Progress|||
+|Komik|Progress|[**Nerjin**](https://github.com/Nerjin)||
+|Aset grafis|**Complete**|[**FreyDerika**](https://github.com/FreyDerika)||
 
 ### Lain-lain
-|nama|status|translator|catatan|
+|Nama|Status|Translator|Catatan|
 |-|-|-|-|
-|Isi Carat|Complete|[**1kazuu**](https://github.com/1kazuu)||
-|Link Data|Complete|[**1kazuu**](https://github.com/1kazuu)||
-|Link Akun|Complete|[**1kazuu**](https://github.com/1kazuu)||
-|Kamus|Complete|[**1kazuu**](https://github.com/1kazuu)||
-|Bantuan|stall|[**1kazuu**](https://github.com/1kazuu)||
-|Tukarkan|Complete|[**1kazuu**](https://github.com/1kazuu)||
+|UI utama|**Complete**|[**Ikazuu**](https://github.com/1kazuu)||
+|Teks data|Progress|[**Ikazuu**](https://github.com/1kazuu)||
+|Aset grafis||||
 
 ### Skill Data
-|status|translator|catatan|
+|Status|Translator|Catatan|
 |-|-|-|
-|*New Update*|[**Xmatography**](https://github.com/Xmatography)| 90 %|
+|Progress|[**Xmatography**](https://github.com/Xmatography)||
+
+### Komentator
+|Status|Translator|Catatan|
+|-|-|-|
+|Progress|[**Xmatography**](https://github.com/Xmatography) & [**Ikazuu**](https://github.com/1kazuu)||
 
 > Perubahan isi tabel bisa terjadi sewaktu-waktu
 
+
 # Cerita
 
-## Supervisor
-- [Xmatography](https://github.com/Xmatography)
-- [MisuMatsu](https://github.com/fadlanaruf)
+## Supervisor / Kurator
+- [**Xmatography**](https://github.com/Xmatography)
+- [**MisuMatsu**](https://github.com/fadlanaruf)
+- [**Ikazuu**](https://github.com/1kazuu)
 
 ## Cerita Utama
-### Season 1
-|cerita|status|translator|catatan|
+### Act 1
+|Cerita|Status|Translator|Catatan|
 |-|-|-|-|
-|Ch. 1 - Mejiro McQueen|complete|Vin, Xmatography||
-|Ch. 2 - Rice Shower|complete|Vin, Xmatography||
-|Ch. 3 - Winning Ticket|complete|Vin, Xmatography||
-|Ch. 4 - Narita Brian|stall|||
-### Season 2
-|cerita|status|translator|catatan|
+|Ch. 1 - Mejiro McQueen|**Complete**|[**Xmatography**](https://github.com/Xmatography) & Vin||
+|Ch. 2 - Rice Shower|**Complete**|[**Xmatography**](https://github.com/Xmatography) & Vin||
+|Ch. 3 - Winning Ticket|**Complete**|[**Xmatography**](https://github.com/Xmatography) & Vin||
+|Ch. 4 - Narita Brian|**Complete**|[**Xmatography**](https://github.com/Xmatography)||
+|Ch. 5 - Silence Suzuka|**Complete**|[**Xmatography**](https://github.com/Xmatography)||
+### Act 2
+|Cerita|Status|Translator|Catatan|
 |-|-|-|-|
-|Ch. 1 - Rhein Kraft|progress|Vin, Xmatography|Eps 1-5|
+|Ch. 1 - Rhein Kraft|**Complete**|[**Xmatography**](https://github.com/Xmatography) & Vin|
+|Ch. 2 - Cesario|Progress|[**Xmatography**](https://github.com/Xmatography) & Vin|
+|Ch. 3 - Fusaichi Pandora|||
 
 
 ## Cerita Event
-|cerita|status|translator|catatan|
+|Cerita|Status|Translator|Catatan|
 |-|-|-|-|
-|Chase Your Dreams!||||
-|Brand-New Friend||||
-|Blooming Maiden's June Pride||||
-|Fantasy World Uma Nest||||
-|Umamusume Summer Story||||
-|Make up in Halloween！||||
-|The Sounds of Autumn||||
-|Miracles of the Holy Night||||
-|Blossoming New Year's Karuta Contest||||
-|Patisserie Grandeur||||
-|Flapping Run-up||||
-|Tonight at the Ligne Droite||||
-|Roar, Tracen Academy Cheerleading Squad!||||
-|The Promised Time: Silks & Three Riddles||||
-|Seek, Solve, Summer Walk!||||
-|Super Smashing☆Summer Vacation||||
-|Wings of Iron: Hazy Tales||||
-|Days in a Flash||||
-|Intertwined Memories, Galloping Emotions||||
-|Illuminate the Heart||||
-|Happy new future ～Bonds dyed in the sunrise～||||
-|Sweet Memory ♥ Teatime||||
-|Leap into a New World!||||
-|Wherefore I adore you||||
-|Ingenious!? Spring Festival! Dodgeball Fury!||||
-|An Oath to My Dear Challengers||||
-|#summer #besties||||
-|Summer's Sunlight Fades to Blue||||
-|Tapestry of Farewells Everlasting||||
-|As the Leaves Rust, Feelings Blossom||||
-|A Gleaming Mejiro Gala||||
-|Together with Everyone||||
-|Come On Down To Calming Koumian!||||
-|To You, My Dancing Orchid ～Let's dance now!～||||
-|Uprising: The Soldiers' Battle Cry||||
-|A Letter From the Baroque Pearl||||
-|Sunset-Lit Jugend by the Shore||||
-|Gazing at the Harvest Moon With You||||
-|Slapstick Crash!||||
-|Gather and Sing, Stars of the Sky||||
-|The Painted Dragon Heralds Dawn||||
-|Phantasmagoria: Phantom Step||||
-|Summer Days Graffiti (With You)||||
-|Words, Hearts, Resonate||||
-|2026 New Year|complete|MisuMatsu|Eps. 1-4|
+|Haloween 2021|Progress|[**MisuMatsu**](https://github.com/fadlanaruf/)|Eps. 1|
+|Christmas 2025|Progress|[**MisuMatsu**](https://github.com/fadlanaruf/)|Eps. 1|
+|New Year 2026|Progress|[**MisuMatsu**](https://github.com/fadlanaruf/)|Eps. 1-4|
 |Event lainnya||||
 
-## Lirik Lagu
-|lagu|status|translator|catatan|
+## Cerita Skenario Karir
+|Skenario|Status|Translator|Catatan|
 |-|-|-|-|
-|うまぴょい伝説 / Umapyoi Legend|**complete**|[Xmatography](https://github.com/Xmatography/)||
-|めにしゅき♡ラッシュっしゅ！/ MeniShuki♡Rush!|**complete**|[MisuMatsu](https://github.com/fadlanaruf/)||
-|ハロー・ポラリス / Hello Polaris|**complete**|MisuMatsu, Xmatography||
-|O - ロライズ/ O -Rorize|**complete**|Xmatography|Perbaikan kata & Indo-english|
-|ささやかな祈り / Sasayaka na Inori (Rice Shower)|**complete**|MisuMatsu||
-|Hajimari no Signal|**complete**|MisuMatsu||
-|Ready! Steady! Derby!|**100**|MisuMatsu||
-|Tracen Ondo|**complete**|MisuMatsu||
-|L'Arc de Glorie|**complete**|MisuMatsu||
-|Gift (Fusaichi Pandora)|**complete**|MisuMatsu||
-|Legend Changer|**complete**|MisuMatsu||
-|Tucker's Grindin' Island|**complete**|MisuMatsu||
-|ユメヲカケル！ / Yume wo Kakeru!|**complete**|MisuMatsu||
+|URA Finale|Progress|[**Xmatography**](https://github.com/Xmatography/)||
+|Design Your Island|Progress|[**Xmatography**](https://github.com/Xmatography/)||
+|Yukoma Hot Springs|Progress|[**Xmatography**](https://github.com/Xmatography/)||
+
+## Lirik Lagu
+|lagu|Status|Translator|Catatan|
+|-|-|-|-|
+|(Credits & Song description)|Progress|[**Ikazuu**](https://github.com/1kazuu)||
+|うまぴょい伝説 / Umapyoi Legend|**Complete**|[**Xmatography**](https://github.com/Xmatography/)||
+|めにしゅき♡ラッシュっしゅ！/ MeniShuki♡Rush!|**Complete**|[**MisuMatsu**](https://github.com/fadlanaruf/) & [**Ikazuu**](https://github.com/1kazuu)||
+|ハロー・ポラリス / Hello Polaris|**Complete**|[**MisuMatsu**](https://github.com/fadlanaruf/) & [**Xmatography**](https://github.com/Xmatography/)||
+|O - ロライズ / O -Rorize|**Complete**|[**Xmatography**](https://github.com/Xmatography/)||
+|ささやかな祈り / A Little Prayer|**Complete**|[**gagakitem**](https://github.com/ggktm) & [**MisuMatsu**](https://github.com/fadlanaruf/)||
+|はじまりのSignal / Signal of Something New|**Complete**|[**MisuMatsu**](https://github.com/fadlanaruf/)||
+|Ready! Steady! Derby!|**Complete**|[**MisuMatsu**](https://github.com/fadlanaruf/)||
+|トレセン音頭 / Tracen Ondo|**Complete**|[**MisuMatsu**](https://github.com/fadlanaruf/)||
+|L'Arc de Glorie|**Complete**|[**MisuMatsu**](https://github.com/fadlanaruf/)||
+|ギフト / Gifted!|**Complete**|[**MisuMatsu**](https://github.com/fadlanaruf/)||
+|Legend Changer|**Complete**|[**MisuMatsu**](https://github.com/fadlanaruf/)||
+|タッカー's スキルアップアイランド / Tucker's Grindin' Island|**Complete**|[**MisuMatsu**](https://github.com/fadlanaruf/)||
+|ユメヲカケル！ / Yume wo Kakeru!|**Complete**|[**MisuMatsu**](https://github.com/fadlanaruf/)||
+|ウマすぎ！グルメパレード / Umalicious! Gourmet Parade|**Complete**|[**Ikazuu**](https://github.com/1kazuu)||
 > Perubahan isi tabel bisa terjadi sewaktu-waktu
 
 # Tokoh
 
 ## Supervisor / Kurator
-- [Xmatography](https://github.com/Xmatography)
-- [MisuMatsu](https://github.com/fadlanaruf)
+- [**Xmatography**](https://github.com/Xmatography)
+- [**MisuMatsu**](https://github.com/fadlanaruf)
+- [**Ikazuu**](https://github.com/1kazuu)
 
 ## Daftar Translator Tokoh dengan area translasi
 
@@ -241,11 +209,11 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <table dir="ltr"><tbody>
 <tr>
 <td colspan="1" rowspan="2">
-<p align='center'><b>nama
+<p align='center'><b>Nama
 </td>
-<td colspan="4" rowspan="1"><p align='center'><b>translator</td>
+<td colspan="4" rowspan="1"><p align='center'><b>Translator</td>
 <td colspan="1" rowspan="2">
-<p align='center'><b>catatan
+<p align='center'><b>Catatan
 </td>
 </tr>
 <tr>
@@ -264,15 +232,15 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 </tr>
 <tr>
 <td>Admire Vega</td>
-<td><b><a href='https://github.com/fadlanaruf'><b>MisuMatsu</td></b>
+<td><a href='https://github.com/fadlanaruf'><b>MisuMatsu</td></b>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/1kazuu'><b>1kazuu</b></a></td>
+<td>&nbsp;<b>Complete</b></td>
 </tr>
 <tr>
 <td>Agnes Digital</td>
-<td><a href='https://github.com/fadlanaruf'>MisuMatsu</td>
+<td><a href='https://github.com/fadlanaruf'><b>MisuMatsu</b></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -280,11 +248,11 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 </tr>
 <tr>
 <td>Agnes Tachyon</td>
+<td>&nbsp;<a href='https://github.com/FreyDerika'><b>FreyDerika</b></a></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
+<td>&nbsp;Progress</td>
 </tr>
 <tr>
 <td>Air Groove</td>
@@ -344,7 +312,7 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 </tr>
 <tr>
 <td>Buena Vista</td>
-<td><a href='https://github.com/fadlanaruf'>MisuMatsu</td>
+<td><a href='https://github.com/fadlanaruf'><b>MisuMatsu</b></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -360,7 +328,7 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 </tr>
 <tr>
 <td>Cesario</td>
-<td><a href='https://github.com/fadlanaruf'>MisuMatsu</td>
+<td><a href='https://github.com/fadlanaruf'><b>MisuMatsu</b></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -368,11 +336,11 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 </tr>
 <tr>
 <td>Cheval Grand</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/1kazuu'><b>1kazuu</b></a></td>
+<td>&nbsp;<a href='https://github.com/1kazuu'><b>1kazuu</b></a></td>
+<td>&nbsp;<a href='https://github.com/1kazuu'><b>1kazuu</b></a></td>
+<td>&nbsp;<a href='https://github.com/1kazuu'><b>1kazuu</b></a></td>
+<td>&nbsp;Progress</td>
 </tr>
 <tr>
 <td>Copano Rickey</td>
@@ -623,6 +591,14 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;</td>
 </tr>
 <tr>
+<td>Kiseki</td>
+<td><a href='https://github.com/Xmatography'><b>Xmatography</b></a></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/1kazuu'><b>1kazuu</b></a></td>
+<td><b>Complete</b></td>
+</tr>
+<tr>
 <td>Kitasan Black</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -640,7 +616,7 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 </tr>
 <tr>
 <td>Manhattan Cafe</td>
-<td><a href='https://github.com/fadlanaruf'>MisuMatsu</td>
+<td><a href='https://github.com/fadlanaruf'><b>MisuMatsu</b></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -824,7 +800,7 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 </tr>
 <tr>
 <td>Rice Shower</td>
-<td><a href='https://github.com/fadlanaruf'>MisuMatsu</td>
+<td><a href='https://github.com/fadlanaruf'><b>MisuMatsu</b></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -914,17 +890,25 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>Special Week</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/Xmatography'><b>Xmatography</b></a></td>
+<td>&nbsp;</td>
+<td>&nbsp;Progress</td>
+</tr>
+<tr>
+<td>Stay Gold</td>
+<td><a href='https://github.com/fadlanaruf'><b>MisuMatsu</b></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
+<td>Eps 1</td>
 </tr>
 <tr>
 <td>Still in Love</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/Nerjin'><b>Nerjin</b></a></td>
+<td>&nbsp;<a href='https://github.com/Nerjin'><b>Nerjin</b></a></td>
+<td>&nbsp;<a href='https://github.com/Nerjin'><b>Nerjin</b></a></td>
+<td>&nbsp;<a href='https://github.com/Nerjin'><b>Nerjin</b></a></td>
+<td>&nbsp;Progress</td>
 </tr>
 <tr>
 <td>Super Creek</td>
@@ -959,14 +943,6 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;</td>
 </tr>
 <tr>
-<td>Tap Dance City</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-</tr>
-<tr>
 <td>Taiki Shuttle</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -975,7 +951,23 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;</td>
 </tr>
 <tr>
+<td>Tamamo Cross</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
 <td>Tanino Gimlet</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>Tap Dance City</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -999,12 +991,28 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;</td>
 </tr>
 <tr>
+<td>Tosen Jordan</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
 <td>Transcend</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
+</tr>
+<tr>
+<td>Tsurumaru Tsuyoshi</td>
+<td><a href='https://github.com/fadlanaruf'><b>Misumatsu</b></a></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>Eps 1</td>
 </tr>
 <tr>
 <td>Twin Turbo</td>
@@ -1015,16 +1023,8 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;</td>
 </tr>
 <tr>
-<td>Tamamo Cross</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-</tr>
-<tr>
 <td>Verxina</td>
-<td><a href='https://github.com/fadlanaruf'>MisuMatsu</td>
+<td><a href='https://github.com/fadlanaruf'><b>MisuMatsu</b></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -1040,22 +1040,6 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 </tr>
 <tr>
 <td>Vodka</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-</tr>
-<tr>
-<td>Yaeno Muteki</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-</tr>
-<tr>
-<td>Yamanin Zephyr</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -1079,47 +1063,23 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;</td>
 </tr>
 <tr>
+<td>Yaeno Muteki</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>Yamanin Zephyr</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
 <td>Zenno Rob Roy</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-</tr>
-<tr>
-<td>Tsumuru Tyoshi</td>
-<td><a href='https://github.com/fadlanaruf'>MisuMatsu</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-</tr>
-<tr>
-<td>Tosen Jordan</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-</tr>
-<tr>
-<td>Stay Gold</td>
-<td><a href='https://github.com/fadlanaruf'>MisuMatsu</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>Eps 1</td>
-</tr>
-<tr>
-<td>Tsurumaru Tsuyoshi</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>Eps 1</td>
-</tr>
-<tr>
-<td>Lainnya</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -1135,11 +1095,11 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <table dir="ltr"><tbody>
 <tr>
 <td colspan="1" rowspan="2">
-<p align='center'><b>nama
+<p align='center'><b>Nama
 </td>
-<td colspan="2" rowspan="1"><p align='center'><b>translator</td>
+<td colspan="2" rowspan="1"><p align='center'><b>Translator</td>
 <td colspan="1" rowspan="2">
-<p align='center'><b>catatan
+<p align='center'><b>Catatan
 </td>
 </tr>
 <tr>
@@ -1150,13 +1110,13 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>Akikawa Yayoi</td>
 <td></td>
 <td><a href='https://github.com/1kazuu'><b>1kazuu</b></a></td>
-<td>Complete</td>
+<td>Progress</td>
 </tr>
 <tr>
 <td>Hayakawa Tazuna</td>
 <td>&nbsp;<a href='https://github.com/Xmatography'><b>Xmatography</b></a></td>
 <td>&nbsp;<a href='https://github.com/1kazuu'><b>1kazuu</b></a></td>
-<td>&nbsp;Progress (60%) UI + (70%) URA + Totorial</td>
+<td>&nbsp;Progress (60%) UI + (70%) URA + Tutorial</td>
 </tr>
 <tr>
 <td>Kashimoto Riko</td>
@@ -1170,33 +1130,6 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td></td>
 <td></td>
 </tr>
-</tbody>
-</table>
-
-> Perubahan isi tabel bisa terjadi sewaktu-waktu
-
-### Komentator
-<table dir="ltr"><tbody>
-<tr>
-<td colspan="1" rowspan="2">
-<p align='center'><b>race event
-</td>
-<td colspan="2" rowspan="1"><p align='center'><b>translator</td>
-<td colspan="1" rowspan="2">
-<p align='center'><b>catatan
-</td>
-</tr>
-<tr>
-<td><p align='center'><b>komentator<br/>pria</td>
-<td><p align='center'><b>komentator<br/>wanita</td>
-</tr>
-<tr>
-<td>Semua Grade (GI,GII,GIII)</td>
-<td><a href='https://github.com/Xmatography'><b>Xmatography</b></a></td>
-<td><a href='https://github.com/Xmatography'><b>Xmatography</b></a></td>
-<td>Progress 90%</td>
-</tr>
-<tr>
 </tbody>
 </table>
 
