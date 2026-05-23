@@ -1,6 +1,6 @@
 # Selamat datang di wiki Umachimi!
 
-[**Umachimi**](https://github.com/Xmatography/umachimi-id) adalah proyek translasi terpusat berbasis komunitas untuk sebuah game simulasi gadis kuda dengan bahasa Indonesia atau bahasa daerah yang berada di kepulauan Indonesia.
+[**Umachimi**](https://umachimi.carrd.co) adalah proyek translasi terpusat berbasis komunitas untuk sebuah game simulasi gadis kuda dengan bahasa Indonesia atau bahasa daerah yang berada di kepulauan Indonesia.
 
 Proyek ini dikemas dalam bentuk repositori Git, dengan format yang hanya bisa dimuat melalui [Hachimi Edge](https://hachimi.noccu.art/id/).
 
@@ -10,6 +10,15 @@ Halaman ini adalah halaman wiki yang memuat informasi tentang panduan, pedoman, 
 
 > [!IMPORTANT]
 > Sebagaimana proyek [Hachimi Edge](https://hachimi.noccu.art/id/) ditujukan, kami himbau untuk tidak menyalin tautan repositori ini untuk disebarkan secara luas.
+
+# Dukungan
+Kamu bisa mendukung proyek ini dengan:
++ Menambahkan konten translasi baru kemudian mengirimkan _**Pull Request**_ pada _branch_ yang tersedia di repositori (lihat [_Quickstart_](#quickstart))
++ Memberi kritik, saran, dan koreksi di [server Discord komunitas]((https://discord.gg/4zvW4VhrYV))
++ Berdonasi sebagai bentuk dukungan dan penyemangat bagi para kontributor proyek ini (via QRIS di laman [Umachimi-ID](https://umachimi.carrd.co))
+
+
+
 
 # 🐎 Informasi Panduan dan Syarat Kontribusi
 
@@ -22,8 +31,8 @@ git clone --branch nama_branch https://github.com/Xmatography/umachimi-id
 + `antarmuka` untuk bagian UI (_User Interface_) 
 + `cerita-lirik` untuk bagian Cerita dan Lirik Lagu
 + `karakter` untuk bagian karakter
-+ `training` untuk bagian Skenario Pelatihan
-+ `komik` untuk bagian komik (_ichi-koma_) 
++ `training` untuk bagian Skenario Karir
++ `komik` untuk bagian Komik (_ichi-koma_) 
 + `grafik` untuk bagian aset grafis
 + `staging` untuk lingkungan _staging_ (ujicoba). yang merasa ingin cepat mencoba-coba hasil kontribusi terkini boleh gunakan _branch_ ini.
 
@@ -53,20 +62,9 @@ Untuk bisa mengubah berkas-berkas terkait, Kami menyarankan untuk mengikuti lang
 Berikut adalah syarat-syarat yang harus dipenuhi agar diakui sebagai kontributor tetap dari proyek ini:
 
 ### Syarat umum
-+ Kontributor harus menguasai beberapa alat yang dibutuhkan (**Git, Visual Studio Code, Python, SQLite, Rust, dan Unity**) untuk mendukung hal teknis proyek.
++ Kontributor harus menguasai beberapa alat yang dibutuhkan yaitu: **Git, Visual Studio Code, Python** (Opsional: **SQLite, Rust, dan Unity**) untuk mendukung hal teknis proyek.
 + Kontributor harus menjelaskan perubahan yang diterapkan pada setiap **_Pull Request_ (PR)** yang diajukan.
 + Laporkan setiap permasalahan, melalui _channel_ `#bug-report👾` di [server Discord](https://discord.gg/4zvW4VhrYV) komunitas (lihat [Dukungan](#dukungan))
-
-### Syarat minimum
-Ketika syarat umum dipenuhi jika kontributor ingin kontribusi terhadap translasi, diharapkan untuk memenuhi syarat minimum berikut:
-
-|konteks|syarat minimum|kriteria penerimaan|
-|-|-|-|
-|Antarmuka/_UI_,<br>Skenario Karir|<ul><li>Terjemahkan semua area dalam satu _Scene_ antarmuka yang dituju.</li><li>Termasuk aset grafis</li><li> Termasuk informasi bantuan dalam antarmuka</li>|Kontribusi diterima apabila 60% selesai pada teks, termasuk aset grafis|
-|Cerita|<ul><li>Utama: Minimal 5 chapter pertama</li><li>Karakter: Minimal 7 chapter pertama</li><li>Event: Minimal 3 chapter pertama</li><ul>|Diterima apabila salah satu syarat minimum terpenuhi|
-|Teks Sistem (umum)|<ul><li>Mengikuti pedoman translasi</li></ul>|Lihat bagian Antarmuka/UI|
-|Teks Sistem (berkaitan dengan karakter)|<ul><li>Mengikuti pedoman translasi</li><ul>|Diterima apabila 50% kalimat dialog karakter diterjemahkan|
-|Teks Sistem (Event)|<ul><li>Mengikuti pedoman translasi</li></ul>|Diterima apabila 100% kalimat dialog karakter diterjemahkan|
 
 ### Peraturan
 + Jika ingin kontribusi, lakukan _fork_ pada repositori proyek ini dan mengirimkan **_Pull Request_ (PR)** kepada _branch_ terkait sesuai area yang diterjemahkan.
@@ -77,11 +75,11 @@ Ketika syarat umum dipenuhi jika kontributor ingin kontribusi terhadap translasi
 + Dilarang mengirimkan PR ke _branch_ `main` . Kami otomatis menolak.
 + Gunakan bahasa yang sopan dalam melakukan PR. 
 
-# 📚 Pedoman Translasi
+# 📚 Pedoman Bahasa Dalam Translasi
 
 Untuk mencapai pengalaman pengguna agar familiar dengan bahasa yang dipakai di dalam proyek ini, ada hal-hal yang perlu ditaati agar bisa diterima kala **_Pull Request_ (PR)** dari kontributor telah sampai ke Supervisor. Berikut tabel pedoman yang dimaksud.
 
-|konteks translasi|cara penerjemahan, anjuran, larangan|
+|Konteks Translasi|Cara penerjemahan, anjuran, larangan|
 |-|-|
 |Umum|1. Utamakan bahasa pemersatu. (**Bahasa Indonesia**) dan wajib mengikuti acuan/kaidah yang berlaku berdasarkan [KBBI](https://kbbi.web.id/) & [EYD](https://eyd.netlify.app/).<br>2. Selalu diskusikan kepada supervisor untuk diksi yang sekiranya butuh penyesuaian.<br>3. Selain yang diperbolehkan, mohon untuk tidak menggunakan pendekatan bahasa informal yang terlalu jauh dari makna prinsip penerjemahan (mis: bahasa dari hal viral, _medsos_, dll).<br>4.**Dilarang** untuk menggunakan diksi/pendekatan bahasa yang bersifat _inside joke_ hingga bersifat stereotip bagi pengguna tertentu.|
 |Antarmuka/_UI_|**1. Gunakan bahasa pemersatu.** atau;<br>2. Gunakan **Bahasa formal/pemersatu daerah utama** dari bahasa daerah terkait (untuk kontributor bahasa daerah).<br>2. Gunakan **bahasa netral** dan **baku**. (jika memungkinkan)|
@@ -94,14 +92,14 @@ Untuk mencapai pengalaman pengguna agar familiar dengan bahasa yang dipakai di d
 
 Selain terjemahan secara umum dengan acuan kritis terhadap kaidah-kaidah tatabahasa Indonesia dari kalimat hingga diksi (tergantung situasi), berikut adalah istilah-istilah khusus _in-game_ yang disepakati:
 
-|istilah dalam game|istilah yang disepakati (atau dengan singkatan)|
+|Istilah dalam game|Istilah yang disepakati (atau dengan singkatan)|
 |-|-|
-|Umamusume/Trainee|[tetap ditulis dengan hal yang sama]|
+|Horsegirls/Trainee|[Umamusume]|
 |Trainer|Trainer (**subjek**)|
-|Train| Latih/Karir (dengan beragam imbuhan)
+|Train| Latih/Karir (tergantung konteks)
 |Level|Tingkat; Lv.|
 |Time|Waktu; Wkt.|
-|Potential|Potensi|
+|Potential/Awakening|Potensi|
 |Rest|Rehat|
 |Infirmary|Klinik|
 |Recreation|Liburan|
@@ -111,21 +109,21 @@ Selain terjemahan secara umum dengan acuan kritis terhadap kaidah-kaidah tatabah
 
 > Daftar akan terus bertambah/berubah mengikuti situasi kedepannya.
 
-# Dukungan
-Kamu bisa mendukung proyek ini dengan:
-+ Mengirimkan _**Pull Request**_ pada _branch_ yang tersedia di repositori (lihat [_Quickstart_](#quickstart))
-+ Mengikuti [server Discord komunitas Umachimi](https://dsc.gg/umachimi)
-+ Berdonasi untuk keberlangsungan proyek ini (sedang dalam wacana)
+## Semuanya siap, selamat menerjemahkan!
+
+Setelah membuat konten translasi baru dan **Pull Request** diterima oleh Maintainer, kamu akan mendapatkan role **Kontributor/Kurator** di [server Discord komunitas](https://discord.gg/4zvW4VhrYV), sebanyak apapun hasil translasi kamu akan kami hargai, terima kasih telah ikut membangun proyek ini! ✨
+
+Jika ada masalah atau merasa kebingungan tentang cara menerjemahkan, kamu bisa memberikan pertanyaan ke channel `#Tanya-terkait-kontribusi❔` di [server Discord komunitas](https://discord.gg/4zvW4VhrYV).
 
 # Kerabat Kerja
 + Project Leader : [**Xmatography**](https://github.com/Xmatography)
-+ Repository Maintainer: [**Xmatography**](https://github.com/Xmatography), [gagakitem](https://github.com/ggktm), [Ikazuu](https://github.com/1kazuu)
++ Repository Maintainer: [**Xmatography**](https://github.com/Xmatography), [**gagakitem**](https://github.com/ggktm), [**Ikazuu**](https://github.com/1kazuu)
 + Supervisor/Kontributor:
-    + Antarmuka/_UI_ : [Ikazuu](https://github.com/1kazuu), [gagakitem](https://github.com/ggktm)
+    + Antarmuka/_UI_ : [**Ikazuu**](https://github.com/1kazuu), [**gagakitem**](https://github.com/ggktm)
     + Cerita, Lirik Lagu: [**Xmatography**](https://github.com/Xmatography), [**MisuMatsu**](https://github.com/fadlanaruf)
     + Karakter: [**Xmatography**](https://github.com/Xmatography), [**MisuMatsu**](https://github.com/fadlanaruf)
     + Skenario : [**Xmatography**](https://github.com/Xmatography)
-    + Komik (_ichi-koma_) : [**Xmatography**](https://github.com/Xmatography)
-    + Aset grafis : [**Xmatography**](https://github.com/Xmatography), [gagakitem](https://github.com/ggktm), [FreyDerika](https://github.com/FreyDerika)
+    + Komik (_ichi-koma_) : [**Nerjin**](https://github.com/Nerjin), [**MisuMatsu**](https://github.com/fadlanaruf)
+    + Aset grafis : [**Xmatography**](https://github.com/Xmatography), [**gagakitem**](https://github.com/ggktm), [**Ikazuu**](https://github.com/1kazuu), [**FreyDerika**](https://github.com/FreyDerika)
 
 > Proyek ini terwujud berkat bantuan dari komunitas [**Hachimi Edge**](https://hachimi.noccu.art/id/) dan para [kontributor](https://github.com/Xmatography/umachimi-id/graphs/contributors).
