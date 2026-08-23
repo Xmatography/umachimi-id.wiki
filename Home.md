@@ -1,6 +1,6 @@
 # Selamat Datang di Wiki Umachimi!
 
-[**Umachimi**](https://umachimi.carrd.co) adalah proyek translasi berbasis komunitas untuk sebuah game simulasi gadis kuda dengan terejemahan bahasa Indonesia.
+[**Umachimi**](https://umachimi.carrd.co) adalah proyek translasi berbasis komunitas untuk sebuah game simulasi gadis kuda dengan terjemahan bahasa Indonesia.
 
 Proyek ini dikemas dalam bentuk repositori Git, dengan format yang hanya bisa dimuat melalui aplikasi [Hachimi Edge](https://hachimi.noccu.art/id/).
 
@@ -55,10 +55,10 @@ Berikut adalah panduan kontribusi dan syarat-syarat yang harus dipenuhi agar dia
 
 + Kontributor **WAJIB** bisa membaca, mengetik, dan mengeja bacaan Bahasa Indonesia yang baik dan benar sesuai dengan kajian **EYD** atau **KBBI**, paham cara mengoperasikan PC, memiliki akses internet, dan memiliki akal sehat untuk berkomunikasi dengan baik.
 + Kontributor **WAJIB** untuk membaca dokumentasi **Panduan Translasi** pada website [Hachimi Edge](https://hachimi.noccu.art/id/docs/translation-guide/welcome) untuk mengetahui bagaimana cara aplikasi bekerja. Hal ini diwajibkan untuk keberlangsungan aktivitas translasi agar tidak terjadi kebingungan saat menggunakan ***Tools*/alat** yang digunakan untuk melakukan proses terjemahan.
-Untuk sebagian ***Tools*** yang tidak ada di website, tersedia juga _Tools_ tambahan lainnya untuk mendukung proses TL di channel `resource-dan-tools` di [server Discord](https://discord.gg/4zvW4VhrYV).
+Untuk sebagian ***Tools*** yang tidak ada di website, tersedia juga _Tools_ tambahan lainnya untuk mendukung proses TL di channel `📢 resource-dan-tools` di [server Discord](https://discord.gg/4zvW4VhrYV).
 + Kontributor harus menguasai beberapa ***Tools*/alat** yang dibutuhkan yaitu: (Wajib) **Gim yang terpasang, Git, Visual Studio Code atau editor teks IDE lainnya, Zokuzoku Edge, Photoshop atau aplikasi editing gambar lainnya (untuk aset grafis)**. (Opsional: **Python, SQLite, Debugger, dan Unity**) untuk mendukung hal teknis proyek.
 
-+ Kontributor diperbolehkan menggunakan AI untuk menerjemahkan tapi dengan syarat, **WAJIB** di tulis ulang ke bahasa sendiri agar menyerupai percakapan sehari-hari dan tidak terlalu kaku/monoton, maka gunakanlah prompt yang proper dan terstruktur agar sesuai konteks.
++ Kontributor diperbolehkan menggunakan AI untuk menerjemahkan tapi dengan syarat, **WAJIB** di tulis ulang ke bahasa sendiri agar menyerupai percakapan alami sehari-hari dan tidak terlalu kaku/monoton, maka gunakanlah prompt yang proper dan terstruktur agar sesuai konteks.
 + **DILARANG KERAS** copy-paste langsung dari AI tanpa meninjau ulang atau mengoreksi hasil terjemahannya, dan **DILARANG KERAS** menggunakan AI-generated untuk translasi aset grafis! Toleransi untuk penggunaan penghapusan objek/latar (background) selama tidak merusak aset asli dari game.
 + **DILARANG** menggunakan repositori dari bahasa lain sebagai acuan translasi! Diusahakan untuk menerjemahkan dari bahasa Jepang langsung menggunakan ZokuZoku Edge sebagaimana bahasa asli dari game ini. Hal ini bertujuan agar tidak menimbulkan perdebatan di komunitas akibat lokalisasi yang tidak sesuai dialog aslinya alias _miss_ TL.
 + Diskusikan setiap permasalahan dan progres TL melalui kategori _channel_ `Maintainer Discuss` di [server Discord](https://discord.gg/4zvW4VhrYV).

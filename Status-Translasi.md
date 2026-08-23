@@ -29,7 +29,7 @@ Berikut adalah tabel legenda status sebagai isyarat keadaan suatu pekerjaan tran
 - [**MisuMatsu**](https://github.com/fadlanaruf) - (Hachimi Site)
 - [**gagakitem**](https://github.com/ggktm) - (Hachimi Site)
 
-## Pengelola Aplikasi & Dukungan Translator (Hachimi Edge)
+## Pengelola Aplikasi & Dukungan Translator
 - [**gagakitem**](https://github.com/ggktm)
 - [**Ikazuu**](https://github.com/1kazuu)
 
@@ -96,34 +96,38 @@ Berikut adalah tabel legenda status sebagai isyarat keadaan suatu pekerjaan tran
 |-|-|-|-|
 |Yayoi Akikawa|**Complete**|[**Ikazuu**](https://github.com/1kazuu)||
 |Tazuna Hayakawa|**Complete**|[**Ikazuu**](https://github.com/1kazuu)||
+|Wartawan Otonashi||||
 
 ### Trainer
 |Nama|Status|Translator|Catatan|
 |-|-|-|-|
 |UI utama|**Complete**|[**Ikazuu**](https://github.com/1kazuu)||
-|Teks data|Progress|[**Ikazuu**](https://github.com/1kazuu)|90%|
-|Aset grafis||||
+|Pengaturan|**Complete**|[**Xmatography**](https://github.com/Xmatography) & [**Ikazuu**](https://github.com/1kazuu)||
+|Teks data|**Complete**|[**Ikazuu**](https://github.com/1kazuu)||
+|Aset grafis|Progress|[**FreyDerika**](https://github.com/FreyDerika)||
 
-### Gadis Kuda
+### Umamusume
 |Nama|Status|Translator|Catatan|
 |-|-|-|-|
 |UI utama|**Complete**|[**Ikazuu**](https://github.com/1kazuu)||
 |Rahasia & Nasihat Tazuna|**Complete**|[**Xmatography**](https://github.com/Xmatography) & [**Ikazuu**](https://github.com/1kazuu)||
 |Teks data lainnya|Progress|[**Xmatography**](https://github.com/Xmatography) & [**Ikazuu**](https://github.com/1kazuu)||
-|Komik|Progress|[**Nerjin**](https://github.com/Nerjin) & [**MisuMatsu**](https://github.com/fadlanaruf)|40%|
+|Komik|Progress|[**Nerjin**](https://github.com/Nerjin), [**MisuMatsu**](https://github.com/fadlanaruf), [**FreyDerika**](https://github.com/FreyDerika)|40%|
 |Aset grafis lainnya|**Complete**|[**FreyDerika**](https://github.com/FreyDerika)||
 
 ### Lain-lain
 |Nama|Status|Translator|Catatan|
 |-|-|-|-|
 |UI utama|**Complete**|[**Ikazuu**](https://github.com/1kazuu)||
+|Bantuan|**Complete**|[**Ikazuu**](https://github.com/1kazuu)||
+|Judul utama|**Complete**|[**gagakitem**](https://github.com/ggktm) & [**Ikazuu**](https://github.com/1kazuu)||
 |Teks data|Progress|[**Ikazuu**](https://github.com/1kazuu)||
 |Aset grafis||||
 
 ### Skill Data
 |Status|Translator|Catatan|
 |-|-|-|
-|Progress|[**Xmatography**](https://github.com/Xmatography) & Vin|*sedang rombak|
+|**Complete**|[**Xmatography**](https://github.com/Xmatography) & [**Ikazuu**](https://github.com/1kazuu)|Nama skill impor dari global + deskripsi dengan rincian kondisi dari [Gametora](https://gametora.com/umamusume/skills)|
 
 ### Komentator
 |Status|Translator|Catatan|
@@ -145,16 +149,16 @@ Berikut adalah tabel legenda status sebagai isyarat keadaan suatu pekerjaan tran
 |-|-|-|-|
 |Ch. 1 - Mejiro McQueen|**Complete**|[**Xmatography**](https://github.com/Xmatography), [**MisuMatsu**](https://github.com/fadlanaruf), Vin||
 |Ch. 2 - Rice Shower|~**Complete**~|[**Xmatography**](https://github.com/Xmatography) & Vin|perlu di koreksi|
-|Ch. 3 - Winning Ticket|~**Complete**~|[**Xmatography**](https://github.com/Xmatography) & Vin||
-|Ch. 4 - Narita Brian|~**Complete**~|[**Xmatography**](https://github.com/Xmatography)||
-|Ch. 5 - Silence Suzuka|~**Complete**~|[**Xmatography**](https://github.com/Xmatography)||
+|Ch. 3 - Winning Ticket|~**Complete**~|[**Xmatography**](https://github.com/Xmatography) & Vin|perlu di koreksi|
+|Ch. 4 - Narita Brian|~**Complete**~|[**Xmatography**](https://github.com/Xmatography)|perlu di koreksi|
+|Ch. 5 - Silence Suzuka|~**Complete**~|[**Xmatography**](https://github.com/Xmatography)|perlu di koreksi|
 
 ### Volume 2
 |Cerita|Status|Translator|Catatan|
 |-|-|-|-|
-|Ch. 1 - Rhein Kraft|~**Complete**~|[**Xmatography**](https://github.com/Xmatography) & Vin|
-|Ch. 2 - Cesario|~**Complete**~|[**Xmatography**](https://github.com/Xmatography) & Vin|
-|Ch. 3 - Fusaichi Pandora|||
+|Ch. 1 - Rhein Kraft|~**Complete**~|[**Xmatography**](https://github.com/Xmatography) & Vin|perlu di koreksi|
+|Ch. 2 - Cesario|~**Complete**~|[**Xmatography**](https://github.com/Xmatography) & Vin|perlu di koreksi|
+|Ch. 3 - Fusaichi Pandora|Progress|[**Nhelv**](https://github.com/nhelv69)|Eps. 1-4|
 
 
 ## Cerita Event
@@ -277,7 +281,7 @@ Berikut adalah tabel legenda status sebagai isyarat keadaan suatu pekerjaan tran
 <td>Ramen Tracen-ken/Kedai Ramen Tracen</td>
 <td><a href='https://github.com/1kazuu'><b>1kazuu</b></a></td>
 <td><a href='https://github.com/1kazuu'><b>1kazuu</b></a></td>
-<td>...</td>
+<td><a href='https://github.com/FreyDerika'><b>FreyDerika<b></td>
 <td>Progress (sisa aset grafis)</td>
 </tr>
 </tbody>
@@ -373,7 +377,7 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <tr>
 <td>1033</td>
 <td>Admire Vega</td>
-<td><a href='https://github.com/fadlanaruf'><b>MisuMatsu</td></b>
+<td><a href='https://github.com/fadlanaruf'><b>MisuMatsu</b></a> & <a href='https://github.com/1kazuu'><b>1kazuu</b></a></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;<a href='https://github.com/1kazuu'><b>1kazuu</b></a></td>
@@ -407,8 +411,8 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;</td>
 </tr>
 <tr>
-<td>1036</td>
-<td>Air Shakur</td>
+<td>1111</td>
+<td>Air Messiah</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -416,8 +420,8 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;</td>
 </tr>
 <tr>
-<td>1111</td>
-<td>Air Messiah</td>
+<td>1036</td>
+<td>Air Shakur</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -452,8 +456,35 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;</td>
 </tr>
 <tr>
+<td>1095</td>
+<td>Believe</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>1054</td>
+<td>Biko Pegasus</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
 <td>1023</td>
 <td>Biwa Hayahide</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>1128</td>
+<td>Blast Onepiece</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -490,7 +521,7 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <tr>
 <td>1110</td>
 <td>Cesario</td>
-<td><a href='https://github.com/fadlanaruf'><b>MisuMatsu</b></td>
+<td><a href='https://github.com/fadlanaruf'><b>MisuMatsu</b></a> & <a href='https://github.com/1kazuu'><b>1kazuu</b></a></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -504,6 +535,15 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;<a href='https://github.com/1kazuu'><b>1kazuu</b></a></td>
 <td>&nbsp;<a href='https://github.com/1kazuu'><b>1kazuu</b></a></td>
 <td>&nbsp;Progress</td>
+</tr>
+<tr>
+<td>1133</td>
+<td>Chrono Genesis</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
 </tr>
 <tr>
 <td>1098</td>
@@ -554,6 +594,15 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>1009</td>
 <td>Daiwa Scarlet</td>
 <td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/NaufalFajri'><b>NaufalFajri</b></a></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>1092</td>
+<td>Dantsu Flame</td>
+<td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -565,6 +614,15 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;<a href='https://github.com/fadlanaruf'><b>MisuMatsu</b></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>1075</td>
+<td>Daring Tact</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 </tr>
@@ -608,7 +666,7 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>1014</td>
 <td>El Condor Pasa</td>
 <td>&nbsp;</td>
-<td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/NaufalFajri'><b>NaufalFajri</b></a></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -628,6 +686,15 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;<a href='https://github.com/fadlanaruf'><b>MisuMatsu</b></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>1127</td>
+<td>Fenomeno</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 </tr>
@@ -671,7 +738,7 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>1113</td>
 <td>Fusaichi Pandora</td>
 <td>&nbsp;</td>
-<td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/NaufalFajri'><b>NaufalFajri</b></a></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -731,8 +798,8 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;</td>
 </tr>
 <tr>
-<td>1012</td>
-<td>Hishi Amazon</td>
+<td>1028</td>
+<td>Hishi Akebono</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -740,8 +807,8 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;</td>
 </tr>
 <tr>
-<td>1028</td>
-<td>Hishi Akebono</td>
+<td>1012</td>
+<td>Hishi Amazon</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -770,7 +837,7 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>1063</td>
 <td>Ikuno Dictus</td>
 <td>&nbsp;</td>
-<td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/NaufalFajri'><b>NaufalFajri</b></a></td>
 <td>&nbsp;<a href='https://github.com/Typhoic'><b>Typhoic</b></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -803,6 +870,15 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;</td>
 </tr>
 <tr>
+<td>1093</td>
+<td>K.S. Miracle</td>
+<td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/NaufalFajri'><b>NaufalFajri</b></a></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
 <td>1104</td>
 <td>Katsuragi Ace</td>
 <td>&nbsp;</td>
@@ -824,7 +900,7 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>1061</td>
 <td>King Halo</td>
 <td>&nbsp;</td>
-<td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/NaufalFajri'><b>NaufalFajri</b></a></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -844,15 +920,6 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;<a href='https://github.com/fadlanaruf'><b>MisuMatsu</td></td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-</tr>
-<tr>
-<td>1093</td>
-<td>K.S. Miracle</td>
-<td>&nbsp;</td>
-<td>&nbsp;<a href='https://github.com/NaufalFajri'><b>NaufalFajri</b></a></td>
-<td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 </tr>
@@ -887,28 +954,11 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>1025</td>
 <td>Manhattan Cafe</td>
 <td><a href='https://github.com/fadlanaruf'><b>MisuMatsu</b></td>
-<td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/NaufalFajri'><b>NaufalFajri</b></a></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>Eps 1</td>
 </tr>
-<tr>
-<td>1056</td>
-<td>Matikanefukukitaru</td>
-<td>&nbsp;</td>
-<td>&nbsp;<a href='https://github.com/NaufalFajri'><b>NaufalFajri</b></a></td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-</tr>
-<tr>
-<td>1062</td>
-<td>Matikanetannhauser</td>
-<td>&nbsp;</td>
-<td>&nbsp;<a href='https://github.com/NaufalFajri'><b>NaufalFajri</b></a></td>
-<td>&nbsp;<a href='https://github.com/fadlanaruf'><b>MisuMatsu</b></td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
 <tr>
 <td>1140</td>
 <td>Marche Lorraine</td>
@@ -933,6 +983,24 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>1056</td>
+<td>Matikanefukukitaru</td>
+<td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/NaufalFajri'><b>NaufalFajri</b></a></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>1062</td>
+<td>Matikanetannhauser</td>
+<td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/NaufalFajri'><b>NaufalFajri</b></a></td>
+<td>&nbsp;<a href='https://github.com/fadlanaruf'><b>MisuMatsu</b></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 </tr>
@@ -1046,6 +1114,15 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;</td>
 </tr>
 <tr>
+<td>1016</td>
+<td>Narita Brian</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
 <td>1050</td>
 <td>Narita Taishin</td>
 <td>&nbsp;</td>
@@ -1082,10 +1159,28 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;</td>
 </tr>
 <tr>
+<td>1051</td>
+<td>Nishino Flower</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
 <td>1096</td>
 <td>No Reason</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>1006</td>
+<td>Oguri Cap</td>
+<td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/NaufalFajri'><b>NaufalFajri</b></a></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -1136,6 +1231,15 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;</td>
 </tr>
 <tr>
+<td>1103</td>
+<td>Royce and Royce</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
 <td>1145</td>
 <td>Rulership</td>
 <td>&nbsp;</td>
@@ -1147,6 +1251,15 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <tr>
 <td>1041</td>
 <td>Sakura Bakushin O</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>1126</td>
+<td>Sakura Chitose O</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -1244,6 +1357,15 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;</td>
 </tr>
 <tr>
+<td>1102</td>
+<td>Sounds of Earth</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
 <td>1001</td>
 <td>Special Week</td>
 <td>&nbsp;</td>
@@ -1292,7 +1414,7 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>1083</td>
 <td>Symboli Kris S</td>
 <td>&nbsp;</td>
-<td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/NaufalFajri'><b>NaufalFajri</b></a></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -1307,10 +1429,19 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;</td>
 </tr>
 <tr>
+<td>1015</td>
+<td>T.M. Opera O</td>
+<td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/NaufalFajri'><b>NaufalFajri</b></a></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
 <td>1010</td>
 <td>Taiki Shuttle</td>
 <td>&nbsp;</td>
-<td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/NaufalFajri'><b>NaufalFajri</b></a></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -1338,15 +1469,6 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>Tap Dance City</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
-</tr>
-<tr>
-<td>1015</td>
-<td>T.M. Opera O</td>
-<td>&nbsp;</td>
-<td>&nbsp;<a href='https://github.com/NaufalFajri'><b>NaufalFajri</b></a></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -1442,10 +1564,19 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>&nbsp;</td>
 </tr>
 <tr>
+<td>1035</td>
+<td>Winning Ticket</td>
+<td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/NaufalFajri'><b>NaufalFajri</b></a></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
 <td>1100</td>
 <td>Wonder Acute</td>
 <td>&nbsp;</td>
-<td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/NaufalFajri'><b>NaufalFajri</b></a></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -1454,7 +1585,7 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>1072</td>
 <td>Yaeno Muteki</td>
 <td>&nbsp;</td>
-<td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/NaufalFajri'><b>NaufalFajri</b></a></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
