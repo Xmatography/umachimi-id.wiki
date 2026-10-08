@@ -71,6 +71,7 @@ Berikut adalah tabel legenda status sebagai isyarat keadaan suatu pekerjaan tran
 |UI utama|**Complete**|[**Ikazuu**](https://github.com/1kazuu)||
 |Teks data|Progress|[**Ikazuu**](https://github.com/1kazuu)||
 |Aset grafis|**Complete**|[**FreyDerika**](https://github.com/FreyDerika)||
+|Champions Meeting|Progress|[**Ikazuu**](https://github.com/1kazuu) & [**FreyDerika**](https://github.com/FreyDerika)||
 
 ### Gacha
 |Nama|Status|Translator|Catatan|
@@ -111,9 +112,11 @@ Berikut adalah tabel legenda status sebagai isyarat keadaan suatu pekerjaan tran
 |-|-|-|-|
 |UI utama|**Complete**|[**Ikazuu**](https://github.com/1kazuu)||
 |Rahasia & Nasihat Tazuna|**Complete**|[**Xmatography**](https://github.com/Xmatography) & [**Ikazuu**](https://github.com/1kazuu)||
-|Teks data lainnya|Progress|[**Xmatography**](https://github.com/Xmatography) & [**Ikazuu**](https://github.com/1kazuu)||
 |Komik|Progress|[**Nerjin**](https://github.com/Nerjin), [**MisuMatsu**](https://github.com/fadlanaruf), [**FreyDerika**](https://github.com/FreyDerika)|40%|
 |Aset grafis lainnya|**Complete**|[**FreyDerika**](https://github.com/FreyDerika)||
+|Teks data lainnya|Progress|[**Xmatography**](https://github.com/Xmatography) & [**Ikazuu**](https://github.com/1kazuu)||
+|Biodata/Profil karakter|**Complete**|[**Ikazuu**](https://github.com/1kazuu)||
+|Jukebox|**Complete**|[**Ikazuu**](https://github.com/1kazuu)||
 
 ### Lain-lain
 |Nama|Status|Translator|Catatan|
@@ -132,7 +135,7 @@ Berikut adalah tabel legenda status sebagai isyarat keadaan suatu pekerjaan tran
 ### Komentator
 |Status|Translator|Catatan|
 |-|-|-|
-|Progress|[**Xmatography**](https://github.com/Xmatography) & [**Ikazuu**](https://github.com/1kazuu)|butuh bantuan translator untuk jikkyo_message|
+|**Complete**|[**Xmatography**](https://github.com/Xmatography) & [**Ikazuu**](https://github.com/1kazuu)||
 
 > Perubahan isi tabel bisa terjadi sewaktu-waktu
 
@@ -290,7 +293,7 @@ Berikut adalah tabel legenda status sebagai isyarat keadaan suatu pekerjaan tran
 ## Lirik Lagu
 |Lagu|Status|Translator|Catatan|
 |-|-|-|-|
-|(Credits & Song description)|Progress|[**Ikazuu**](https://github.com/1kazuu)|50%|
+|(Credits & Song description)|**Complete**|[**Ikazuu**](https://github.com/1kazuu)||
 |うまぴょい伝説 / Umapyoi Legend|**Complete**|[**Xmatography**](https://github.com/Xmatography/) & [**MisuMatsu**](https://github.com/fadlanaruf/)||
 |Make debut!|**Complete**|[**Xmatography**](https://github.com/Xmatography/) & [**MisuMatsu**](https://github.com/fadlanaruf/)||
 |めにしゅき♡ラッシュっしゅ！/ Super Suki♡Shuki Rush!|**Complete**|[**MisuMatsu**](https://github.com/fadlanaruf/) & [**Ikazuu**](https://github.com/1kazuu)||
@@ -320,9 +323,10 @@ Berikut adalah tabel legenda status sebagai isyarat keadaan suatu pekerjaan tran
 |NEXT FRONTIER|**Complete**|[**MisuMatsu**](https://github.com/fadlanaruf/)||
 |グロウアップ・シャイン! / Grow-up Shine!|**Complete**|[**MisuMatsu**](https://github.com/fadlanaruf/)||
 |ゆこまロマン純情派 / Yukoma Thermae|**Complete**|[**Ikazuu**](https://github.com/1kazuu)||
-|VOLTAGE|**Complete**|[**MisuMatsu**](https://github.com/fadlanaruf/)||
+|VOLTAGE|**Complete**|[**MisuMatsu**](https://github.com/fadlanaruf/) & [**Ikazuu**](https://github.com/1kazuu)||
 |UMA IN AMERICA|**Complete**|[**MisuMatsu**](https://github.com/fadlanaruf/) & [**Ikazuu**](https://github.com/1kazuu)||
 |トレセンラーメン列伝 / Tracen Ramen Chronicles|**Complete**|[**MisuMatsu**](https://github.com/fadlanaruf/)||
+|Beyond|**Complete**|[**MisuMatsu**](https://github.com/fadlanaruf/) & [**Ikazuu**](https://github.com/1kazuu)||
 
 > Perubahan isi tabel bisa terjadi sewaktu-waktu
 
@@ -684,7 +688,7 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>1081</td>
 <td>Espoir City</td>
 <td>&nbsp;</td>
-<td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/NaufalFajri'><b>NaufalFajri</b></a></td>
 <td>&nbsp;<a href='https://github.com/fadlanaruf'><b>MisuMatsu</b></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -1234,7 +1238,7 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <td>1103</td>
 <td>Royce and Royce</td>
 <td>&nbsp;</td>
-<td>&nbsp;</td>
+<td>&nbsp;<a href='https://github.com/NaufalFajri'><b>NaufalFajri</b></a></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
@@ -1449,10 +1453,10 @@ Tabel terkait mempunyai petunjuk sebagai berikut:
 <tr>
 <td>1021</td>
 <td>Tamamo Cross</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
 <td>&nbsp;<a href='https://github.com/1kazuu'><b>1kazuu</b></a></td>
-<td>&nbsp;<a href='https://github.com/1kazuu'><b>1kazuu</b></a></td>
-<td>&nbsp;<a href='https://github.com/1kazuu'><b>1kazuu</b></a></td>
-<td>&nbsp;<a href='https://github.com/1kazuu'><b>1kazuu</b></a></td>
+<td>&nbsp;</td>
 <td>&nbsp;Progress</td>
 </tr>
 <tr>
